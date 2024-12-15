@@ -1,6 +1,6 @@
 1. **Error:** "Database connection failed"
-**Cause:** The system could not connect to the database.
-**Solution:**
+* **Cause:** The system could not connect to the database.
+* **Solution:**
 Ensure that the database service is running.
 Verify that the connection settings in DBUtils (e.g., dbURL, dbUsername, dbPassword) match your local database configuration.
 Check your PostgreSQL credentials and ensure the database schema (test) has been initialized with init.sql.
