@@ -1,4 +1,4 @@
-Project Content (packages and classes)
+**Project Content (packages and classes)**
 
 Package Main:
 Main
@@ -31,7 +31,7 @@ TeacherCRUDUtils
 Resources
 init.sql
 
-Class descriptions:
+**Class descriptions:**# 
 
 Admin
 The Admin class is a console-based menu application designed to perform administrative tasks on events and users.
