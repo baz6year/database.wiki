@@ -1,14 +1,14 @@
-DATABASE SCHEMA
+**DATABASE SCHEMA**
 
-Entity-Relationship (E-R) Model
+**Entity-Relationship (E-R) Model**
 
 <img width="1440" alt="Снимок экрана 2024-12-11 в 15 14 05" src="https://github.com/user-attachments/assets/ddfd116b-6aa6-4efa-ad2a-8d78d8ac37ec" />
 
-Relational Model
+**Relational Model**
 
 <img width="1440" alt="Снимок экрана 2024-12-11 в 16 19 41" src="https://github.com/user-attachments/assets/90f8f42c-8949-4045-b912-0b6066f453bb" />
 
-Sample SQL queries :
+**Sample SQL queries :**
 
 Retrieve all records from the schedule table.
 select * from schedule;
